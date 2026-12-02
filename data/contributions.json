@@ -1,14 +1,14 @@
 {
   "username": "shivenverma",
-  "generated_at": "2026-11-30T19:27:22Z",
+  "generated_at": "2026-12-02T02:56:26Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-30"
+    "end": "2026-12-02"
   },
-  "total_contributions": 172,
-  "active_days": 103,
-  "current_streak": 98,
-  "longest_streak": 98,
+  "total_contributions": 173,
+  "active_days": 104,
+  "current_streak": 0,
+  "longest_streak": 99,
   "best_day": {
     "date": "2026-08-25",
     "count": 28
@@ -64,7 +64,11 @@
     },
     {
       "month": "2026-11",
-      "total": 29
+      "total": 30
+    },
+    {
+      "month": "2026-12",
+      "total": 0
     }
   ],
   "days": [
@@ -1530,6 +1534,14 @@
     },
     {
       "date": "2026-11-30",
+      "count": 1
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0
+    },
+    {
+      "date": "2026-12-02",
       "count": 0
     }
   ]
